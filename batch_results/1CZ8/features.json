@@ -1,0 +1,73 @@
+{
+  "rbd": {
+    "num_residues": 0,
+    "avg_hydrophobicity": 0,
+    "total_charge": 0,
+    "key_sites": {
+      "high_risk": [],
+      "medium_risk": [],
+      "low_risk": []
+    },
+    "residue_list": []
+  },
+  "stability": {
+    "salt_bridges": [
+      {
+        "res1": 153,
+        "res2": 154,
+        "distance": 3.637140856145935
+      },
+      {
+        "res1": 72,
+        "res2": 101,
+        "distance": 3.8702994445034187
+      },
+      {
+        "res1": 72,
+        "res2": 101,
+        "distance": 3.984535539951401
+      }
+    ],
+    "hydrogen_bond_potentials": [
+      {
+        "res1": 108,
+        "res2": 109,
+        "distance": 3.3978326090608344
+      }
+    ],
+    "structural_compactness": 31.974992810304897
+  },
+  "antibody_interface": {
+    "class1": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class2": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class3": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class4": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    }
+  },
+  "ace2_binding": {
+    "binding_sites": [],
+    "total_binding_affinity": 0,
+    "critical_sites": []
+  },
+  "mutation_impact": {
+    "mutations": [],
+    "total_mutations": 0,
+    "key_mutations": [],
+    "avg_impact": 0
+  }
+}

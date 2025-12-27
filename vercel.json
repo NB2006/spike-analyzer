@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/analyze.js": {
+      "runtime": "python@3.9"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/analyze", "destination": "/api/analyze" }
+  ]
+}

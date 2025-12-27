@@ -1,0 +1,644 @@
+{
+  "rbd": {
+    "num_residues": 200,
+    "avg_hydrophobicity": -0.41450000000000015,
+    "total_charge": -6,
+    "key_sites": {
+      "high_risk": [
+        {
+          "res_id": 417,
+          "aa_code": "K",
+          "properties": {
+            "hydrophobic": -3.9,
+            "polar": 1.0,
+            "charge": 1,
+            "volume": 168.6
+          }
+        },
+        {
+          "res_id": 477,
+          "aa_code": "K",
+          "properties": {
+            "hydrophobic": -3.9,
+            "polar": 1.0,
+            "charge": 1,
+            "volume": 168.6
+          }
+        },
+        {
+          "res_id": 484,
+          "aa_code": "D",
+          "properties": {
+            "hydrophobic": -3.5,
+            "polar": 1.0,
+            "charge": -1,
+            "volume": 111.1
+          }
+        },
+        {
+          "res_id": 501,
+          "aa_code": "Q",
+          "properties": {
+            "hydrophobic": -3.5,
+            "polar": 1.0,
+            "charge": 0,
+            "volume": 143.8
+          }
+        }
+      ],
+      "medium_risk": [
+        {
+          "res_id": 346,
+          "aa_code": "T",
+          "properties": {
+            "hydrophobic": -0.7,
+            "polar": 1.0,
+            "charge": 0,
+            "volume": 116.1
+          }
+        },
+        {
+          "res_id": 493,
+          "aa_code": "N",
+          "properties": {
+            "hydrophobic": -3.5,
+            "polar": 1.0,
+            "charge": 0,
+            "volume": 114.1
+          }
+        },
+        {
+          "res_id": 498,
+          "aa_code": "L",
+          "properties": {
+            "hydrophobic": 3.8,
+            "polar": 0.0,
+            "charge": 0,
+            "volume": 166.7
+          }
+        }
+      ],
+      "low_risk": []
+    },
+    "residue_list": [
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541
+    ]
+  },
+  "stability": {
+    "salt_bridges": [
+      {
+        "res1": 170,
+        "res2": 171,
+        "distance": 3.6983708672506594
+      },
+      {
+        "res1": 269,
+        "res2": 270,
+        "distance": 3.9470556463806052
+      },
+      {
+        "res1": 560,
+        "res2": 561,
+        "distance": 3.3717592681714432
+      },
+      {
+        "res1": 649,
+        "res2": 650,
+        "distance": 3.6587835837201417
+      },
+      {
+        "res1": 758,
+        "res2": 759,
+        "distance": 2.645558329540277
+      },
+      {
+        "res1": 1170,
+        "res2": 1171,
+        "distance": 3.5187584480360417
+      },
+      {
+        "res1": 173,
+        "res2": 174,
+        "distance": 3.4278642631017373
+      },
+      {
+        "res1": 148,
+        "res2": 149,
+        "distance": 3.697499523420454
+      }
+    ],
+    "hydrogen_bond_potentials": [
+      {
+        "res1": 560,
+        "res2": 561,
+        "distance": 3.3717592681714432
+      },
+      {
+        "res1": 563,
+        "res2": 564,
+        "distance": 3.1914714964260624
+      },
+      {
+        "res1": 564,
+        "res2": 565,
+        "distance": 3.465678901744939
+      },
+      {
+        "res1": 648,
+        "res2": 649,
+        "distance": 3.083357240898301
+      },
+      {
+        "res1": 755,
+        "res2": 756,
+        "distance": 3.430997896020915
+      },
+      {
+        "res1": 756,
+        "res2": 757,
+        "distance": 2.722196332926776
+      },
+      {
+        "res1": 758,
+        "res2": 759,
+        "distance": 2.645558329540277
+      },
+      {
+        "res1": 759,
+        "res2": 760,
+        "distance": 3.251657548466622
+      },
+      {
+        "res1": 991,
+        "res2": 992,
+        "distance": 3.330235705246704
+      },
+      {
+        "res1": 1126,
+        "res2": 1127,
+        "distance": 3.3563007212182314
+      },
+      {
+        "res1": 1169,
+        "res2": 1170,
+        "distance": 3.35242175523904
+      },
+      {
+        "res1": 173,
+        "res2": 174,
+        "distance": 3.4278642631017373
+      },
+      {
+        "res1": 56,
+        "res2": 57,
+        "distance": 3.448920935315212
+      },
+      {
+        "res1": 132,
+        "res2": 133,
+        "distance": 3.2499811366973974
+      },
+      {
+        "res1": 135,
+        "res2": 136,
+        "distance": 3.3298886068986926
+      },
+      {
+        "res1": 136,
+        "res2": 137,
+        "distance": 3.293350379273868
+      }
+    ],
+    "structural_compactness": 46.569704270813915
+  },
+  "antibody_interface": {
+    "class1": {
+      "sites": [
+        {
+          "site": 417,
+          "aa_code": "K",
+          "solvent_accessibility": 0.9033076122192121,
+          "hydrophobicity": -3.9,
+          "charge": 1
+        },
+        {
+          "site": 484,
+          "aa_code": "D",
+          "solvent_accessibility": 0.8355256379903976,
+          "hydrophobicity": -3.5,
+          "charge": -1
+        },
+        {
+          "site": 486,
+          "aa_code": "N",
+          "solvent_accessibility": 0.771387965558283,
+          "hydrophobicity": -3.5,
+          "charge": 0
+        }
+      ],
+      "total_sites": 3,
+      "avg_solvent_accessibility": 0.8367404052559642
+    },
+    "class2": {
+      "sites": [
+        {
+          "site": 493,
+          "aa_code": "N",
+          "solvent_accessibility": 0.7680535935995362,
+          "hydrophobicity": -3.5,
+          "charge": 0
+        }
+      ],
+      "total_sites": 1,
+      "avg_solvent_accessibility": 0.7680535935995362
+    },
+    "class3": {
+      "sites": [
+        {
+          "site": 498,
+          "aa_code": "L",
+          "solvent_accessibility": 0.6642903885842045,
+          "hydrophobicity": 3.8,
+          "charge": 0
+        }
+      ],
+      "total_sites": 1,
+      "avg_solvent_accessibility": 0.6642903885842045
+    },
+    "class4": {
+      "sites": [
+        {
+          "site": 374,
+          "aa_code": "F",
+          "solvent_accessibility": 0.8317301028493596,
+          "hydrophobicity": 2.8,
+          "charge": 0
+        },
+        {
+          "site": 376,
+          "aa_code": "I",
+          "solvent_accessibility": 0.6685055952304783,
+          "hydrophobicity": 4.5,
+          "charge": 0
+        },
+        {
+          "site": 408,
+          "aa_code": "I",
+          "solvent_accessibility": 0.795759779167082,
+          "hydrophobicity": 4.5,
+          "charge": 0
+        }
+      ],
+      "total_sites": 3,
+      "avg_solvent_accessibility": 0.7653318257489733
+    }
+  },
+  "ace2_binding": {
+    "binding_sites": [
+      {
+        "site": 24,
+        "aa_code": "I",
+        "binding_affinity": 0.5,
+        "charge": 0,
+        "hydrophobicity": 4.5
+      },
+      {
+        "site": 42,
+        "aa_code": "I",
+        "binding_affinity": 0.5,
+        "charge": 0,
+        "hydrophobicity": 4.5
+      },
+      {
+        "site": 82,
+        "aa_code": "N",
+        "binding_affinity": 0.3,
+        "charge": 0,
+        "hydrophobicity": -3.5
+      },
+      {
+        "site": 353,
+        "aa_code": "N",
+        "binding_affinity": 0.3,
+        "charge": 0,
+        "hydrophobicity": -3.5
+      },
+      {
+        "site": 355,
+        "aa_code": "V",
+        "binding_affinity": 0.5,
+        "charge": 0,
+        "hydrophobicity": 4.2
+      },
+      {
+        "site": 357,
+        "aa_code": "F",
+        "binding_affinity": 0.5,
+        "charge": 0,
+        "hydrophobicity": 2.8
+      },
+      {
+        "site": 359,
+        "aa_code": "K",
+        "binding_affinity": 0.7,
+        "charge": 1,
+        "hydrophobicity": -3.9
+      }
+    ],
+    "total_binding_affinity": 3.3,
+    "critical_sites": [
+      359
+    ]
+  },
+  "mutation_impact": {
+    "mutations": [
+      {
+        "position": 346,
+        "from": "K",
+        "to": "T",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 477,
+        "from": "S",
+        "to": "K",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 484,
+        "from": "E",
+        "to": "D",
+        "impact_score": 0.16380000000000008,
+        "is_key_site": true
+      },
+      {
+        "position": 493,
+        "from": "Q",
+        "to": "N",
+        "impact_score": 0.17820000000000008,
+        "is_key_site": true
+      },
+      {
+        "position": 498,
+        "from": "Q",
+        "to": "L",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 501,
+        "from": "N",
+        "to": "Q",
+        "impact_score": 0.17820000000000008,
+        "is_key_site": true
+      }
+    ],
+    "total_mutations": 6,
+    "key_mutations": [
+      {
+        "position": 346,
+        "from": "K",
+        "to": "T",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 477,
+        "from": "S",
+        "to": "K",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 484,
+        "from": "E",
+        "to": "D",
+        "impact_score": 0.16380000000000008,
+        "is_key_site": true
+      },
+      {
+        "position": 493,
+        "from": "Q",
+        "to": "N",
+        "impact_score": 0.17820000000000008,
+        "is_key_site": true
+      },
+      {
+        "position": 498,
+        "from": "Q",
+        "to": "L",
+        "impact_score": 1.0,
+        "is_key_site": true
+      },
+      {
+        "position": 501,
+        "from": "N",
+        "to": "Q",
+        "impact_score": 0.17820000000000008,
+        "is_key_site": true
+      }
+    ],
+    "avg_impact": 0.5867
+  }
+}

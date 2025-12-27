@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SARS-CoV-2 Spike蛋白分析系统</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧬 SARS-CoV-2 Spike蛋白免疫逃逸分析系统</h1>
+            <p class="subtitle">上传PDB文件，获取详细的免疫逃逸风险评估报告</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-box" id="uploadBox">
+                    <div class="upload-icon">📁</div>
+                    <h3>上传PDB文件</h3>
+                    <p>拖放文件到此处，或点击选择文件</p>
+                    <input type="file" id="fileInput" accept=".pdb">
+                    <p class="file-note">支持 .pdb 格式文件</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="analyzeBtn" class="btn btn-primary" disabled>
+                    🔍 开始分析
+                </button>
+                <button id="exampleBtn" class="btn btn-secondary">
+                    📋 使用示例文件
+                </button>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>正在分析中，这可能需要几分钟时间...</p>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+                <div class="progress-steps">
+                    <div class="step active">1. 解析PDB文件</div>
+                    <div class="step">2. 提取特征</div>
+                    <div class="step">3. 风险评估</div>
+                    <div class="step">4. 生成报告</div>
+                </div>
+            </div>
+
+            <div id="results" class="results hidden">
+                <h2>📊 分析结果</h2>
+
+                <div class="risk-summary">
+                    <h3>总体风险评估</h3>
+                    <div class="risk-level" id="riskLevel">
+                        <!-- 动态填充 -->
+                    </div>
+                    <div class="risk-score">
+                        风险分数: <span id="riskScore">0.00%</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-fill" id="riskProgress"></div>
+                    </div>
+                </div>
+
+                <div class="risk-breakdown">
+                    <h3>风险分解</h3>
+                    <div class="breakdown-grid" id="breakdownGrid">
+                        <!-- 动态填充 -->
+                    </div>
+                </div>
+
+                <div class="key-findings">
+                    <h3>关键发现</h3>
+                    <div class="findings-list" id="findingsList">
+                        <!-- 动态填充 -->
+                    </div>
+                </div>
+
+                <div class="report-actions">
+                    <button id="downloadHtmlBtn" class="btn btn-success">
+                        📥 下载HTML报告
+                    </button>
+                    <button id="downloadTextBtn" class="btn btn-secondary">
+                        📄 下载文本摘要
+                    </button>
+                </div>
+            </div>
+
+            <div id="error" class="error hidden">
+                <div class="error-icon">❌</div>
+                <h3>分析失败</h3>
+                <p id="errorMessage"></p>
+                <button onclick="location.reload()" class="btn btn-primary">
+                    重试
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 SARS-CoV-2 Spike蛋白分析系统 | 基于生物物理原理的分析引擎</p>
+            <p class="disclaimer">
+                注意：本分析为计算预测结果，仅供参考。实际风险评估需要实验验证。
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,592 @@
+[
+  {
+    "file": "1AK4.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1AK4.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.422998432497064,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8323890607044989,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.4,
+      "evolutionary_pressure": 0.9328171428571428
+    },
+    "report_file": "./batch_results\\1AK4\\report_20251227_114111.html",
+    "output_dir": "./batch_results\\1AK4",
+    "status": "success",
+    "key_findings": [
+      "发现7个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1BJ1.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1BJ1.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.26649562830331613,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8883187610110538,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1BJ1\\report_20251227_114113.html",
+    "output_dir": "./batch_results\\1BJ1",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1CZ8.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1CZ8.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.266043733823186,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8868124460772867,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1CZ8\\report_20251227_114115.html",
+    "output_dir": "./batch_results\\1CZ8",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1DQJ.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1DQJ.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.2711899148084304,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9039663826947681,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1DQJ\\report_20251227_114117.html",
+    "output_dir": "./batch_results\\1DQJ",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1DVF.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1DVF.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.36483726984248255,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8561242328082751,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.54,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1DVF\\report_20251227_114118.html",
+    "output_dir": "./batch_results\\1DVF",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1FFW.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1FFW.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.2867109905247869,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8090366350826228,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.22000000000000003,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1FFW\\report_20251227_114118.html",
+    "output_dir": "./batch_results\\1FFW",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1JRH.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1JRH.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.25886817932100414,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8628939310700139,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1JRH\\report_20251227_114119.html",
+    "output_dir": "./batch_results\\1JRH",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1JTG.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1JTG.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.27832501434213996,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8477500478071331,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.12,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1JTG\\report_20251227_114120.html",
+    "output_dir": "./batch_results\\1JTG",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1KTZ.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1KTZ.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.3018859032958727,
+    "risk_breakdown": {
+      "structural_destabilization": 0.859619677652909,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.22000000000000003,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1KTZ\\report_20251227_114120.html",
+    "output_dir": "./batch_results\\1KTZ",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1MHP.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1MHP.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.2595225881440726,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8650752938135754,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1MHP\\report_20251227_114122.html",
+    "output_dir": "./batch_results\\1MHP",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1MLC.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1MLC.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.27228690890176294,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9076230296725432,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1MLC\\report_20251227_114124.html",
+    "output_dir": "./batch_results\\1MLC",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1N8Z.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1N8Z.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.3776914542632096,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9456381808773655,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.94
+    },
+    "report_file": "./batch_results\\1N8Z\\report_20251227_114129.html",
+    "output_dir": "./batch_results\\1N8Z",
+    "status": "success",
+    "key_findings": [
+      "发现7个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1T83.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1T83.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.4736659431980413,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9188864773268045,
+      "antibody_interface_impact": 0.06999999999999999,
+      "ace2_affinity_change": 0.41999999999999993,
+      "evolutionary_pressure": 0.8600000000000001
+    },
+    "report_file": "./batch_results\\1T83\\report_20251227_114131.html",
+    "output_dir": "./batch_results\\1T83",
+    "status": "success",
+    "key_findings": [
+      "发现3个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1VFB.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1VFB.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.24862137853412317,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8287379284470773,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\1VFB\\report_20251227_114132.html",
+    "output_dir": "./batch_results\\1VFB",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "1YY9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\1YY9.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.6562953333333333,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9019999999999999,
+      "antibody_interface_impact": 0.27,
+      "ace2_affinity_change": 0.8999999999999999,
+      "evolutionary_pressure": 0.9769533333333333
+    },
+    "report_file": "./batch_results\\1YY9\\report_20251227_114137.html",
+    "output_dir": "./batch_results\\1YY9",
+    "status": "success",
+    "key_findings": [
+      "发现9个关键位点突变"
+    ]
+  },
+  {
+    "file": "2JEL.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\2JEL.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.26547752717853934,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8849250905951311,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\2JEL\\report_20251227_114139.html",
+    "output_dir": "./batch_results\\2JEL",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "2NY7.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\2NY7.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.36182475919213186,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9060825306404395,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.8999999999999999
+    },
+    "report_file": "./batch_results\\2NY7\\report_20251227_114141.html",
+    "output_dir": "./batch_results\\2NY7",
+    "status": "success",
+    "key_findings": [
+      "发现5个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "2NYY.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\2NYY.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.544401,
+    "risk_breakdown": {
+      "structural_destabilization": 0.776,
+      "antibody_interface_impact": 0.19999999999999998,
+      "ace2_affinity_change": 0.7599999999999999,
+      "evolutionary_pressure": 0.79601
+    },
+    "report_file": "./batch_results\\2NYY\\report_20251227_114156.html",
+    "output_dir": "./batch_results\\2NYY",
+    "status": "success",
+    "key_findings": [
+      "RBD区域净负电荷，可能影响抗体结合",
+      "发现6个关键位点突变"
+    ]
+  },
+  {
+    "file": "2NZ9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\2NZ9.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.537201,
+    "risk_breakdown": {
+      "structural_destabilization": 0.752,
+      "antibody_interface_impact": 0.19999999999999998,
+      "ace2_affinity_change": 0.7599999999999999,
+      "evolutionary_pressure": 0.79601
+    },
+    "report_file": "./batch_results\\2NZ9\\report_20251227_114209.html",
+    "output_dir": "./batch_results\\2NZ9",
+    "status": "success",
+    "key_findings": [
+      "RBD区域净负电荷，可能影响抗体结合",
+      "发现6个关键位点突变"
+    ]
+  },
+  {
+    "file": "3BDY.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3BDY.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.2674515444344447,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8915051481148156,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\3BDY\\report_20251227_114211.html",
+    "output_dir": "./batch_results\\3BDY",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3BE1.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3BE1.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.5401999999999999,
+    "risk_breakdown": {
+      "structural_destabilization": 0.954,
+      "antibody_interface_impact": 0.13,
+      "ace2_affinity_change": 0.54,
+      "evolutionary_pressure": 0.94
+    },
+    "report_file": "./batch_results\\3BE1\\report_20251227_114216.html",
+    "output_dir": "./batch_results\\3BE1",
+    "status": "success",
+    "key_findings": [
+      "发现7个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3BN9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3BN9.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.3133337154664235,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8977790515547452,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.22000000000000003,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\3BN9\\report_20251227_114218.html",
+    "output_dir": "./batch_results\\3BN9",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3HFM.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3HFM.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.25685987306326896,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8561995768775632,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\3HFM\\report_20251227_114219.html",
+    "output_dir": "./batch_results\\3HFM",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3K2M.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3K2M.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.24594471630194756,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8198157210064919,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\3K2M\\report_20251227_114220.html",
+    "output_dir": "./batch_results\\3K2M",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3NGB.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3NGB.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.36164377033232553,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9084792344410851,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.891
+    },
+    "report_file": "./batch_results\\3NGB\\report_20251227_114223.html",
+    "output_dir": "./batch_results\\3NGB",
+    "status": "success",
+    "key_findings": [
+      "发现6个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3NPS.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3NPS.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.36383818828393044,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8527939609464349,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.54,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\3NPS\\report_20251227_114225.html",
+    "output_dir": "./batch_results\\3NPS",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "3WJJ.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\3WJJ.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.4681152312345282,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9003841041150942,
+      "antibody_interface_impact": 0.06999999999999999,
+      "ace2_affinity_change": 0.41999999999999993,
+      "evolutionary_pressure": 0.8600000000000001
+    },
+    "report_file": "./batch_results\\3WJJ\\report_20251227_114226.html",
+    "output_dir": "./batch_results\\3WJJ",
+    "status": "success",
+    "key_findings": [
+      "发现3个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "HM_1KTZ.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\HM_1KTZ.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.28086885419553914,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8562295139851305,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.12,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\HM_1KTZ\\report_20251227_114227.html",
+    "output_dir": "./batch_results\\HM_1KTZ",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "HM_1YY9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\HM_1YY9.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.5926071329270926,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8630393319791974,
+      "antibody_interface_impact": 0.27,
+      "ace2_affinity_change": 0.6399999999999999,
+      "evolutionary_pressure": 0.9769533333333333
+    },
+    "report_file": "./batch_results\\HM_1YY9\\report_20251227_114228.html",
+    "output_dir": "./batch_results\\HM_1YY9",
+    "status": "success",
+    "key_findings": [
+      "发现9个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "HM_2NYY.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\HM_2NYY.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.64440075,
+    "risk_breakdown": {
+      "structural_destabilization": 0.899,
+      "antibody_interface_impact": 0.34,
+      "ace2_affinity_change": 0.7599999999999999,
+      "evolutionary_pressure": 0.8670075
+    },
+    "report_file": "./batch_results\\HM_2NYY\\report_20251227_114245.html",
+    "output_dir": "./batch_results\\HM_2NYY",
+    "status": "success",
+    "key_findings": [
+      "RBD区域净负电荷，可能影响抗体结合",
+      "发现8个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "HM_2NZ9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\HM_2NZ9.pdb",
+    "risk_level": "中风险",
+    "risk_score": 0.6375007500000001,
+    "risk_breakdown": {
+      "structural_destabilization": 0.8760000000000001,
+      "antibody_interface_impact": 0.34,
+      "ace2_affinity_change": 0.7599999999999999,
+      "evolutionary_pressure": 0.8670075
+    },
+    "report_file": "./batch_results\\HM_2NZ9\\report_20251227_114303.html",
+    "output_dir": "./batch_results\\HM_2NZ9",
+    "status": "success",
+    "key_findings": [
+      "RBD区域净负电荷，可能影响抗体结合",
+      "发现8个关键位点突变",
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  },
+  {
+    "file": "HM_3BN9.pdb",
+    "path": "C:/Users/HANWANG/Desktop/Topnettree/data/AB-Bind-Database\\HM_3BN9.pdb",
+    "risk_level": "低风险",
+    "risk_score": 0.2717493586837073,
+    "risk_breakdown": {
+      "structural_destabilization": 0.9058311956123577,
+      "antibody_interface_impact": 0.0,
+      "ace2_affinity_change": 0.0,
+      "evolutionary_pressure": 0.0
+    },
+    "report_file": "./batch_results\\HM_3BN9\\report_20251227_114305.html",
+    "output_dir": "./batch_results\\HM_3BN9",
+    "status": "success",
+    "key_findings": [
+      "盐桥数量较少，结构稳定性可能降低"
+    ]
+  }
+]

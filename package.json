@@ -1,0 +1,14 @@
+{
+  "name": "spike-analyzer-website",
+  "version": "1.0.0",
+  "description": "SARS-CoV-2 Spike蛋白免疫逃逸分析网站",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@vercel/python": "^3.0.0"
+  }
+}

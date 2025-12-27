@@ -1,0 +1,33 @@
+# config.yaml
+# SARS-CoV-2 Spike蛋白分析配置
+
+spike_protein:
+  rbd_region: [319, 541]  # RBD区域残基范围
+  ace2_interface: [24, 42, 82, 353, 355, 357, 359]  # ACE2结合关键残基
+  known_antibody_sites:
+    class1: [417, 484, 486]    # RBM区域表位
+    class2: [452, 490, 493]    # RBD核心表位
+    class3: [443, 450, 498]    # RBD侧面表位
+    class4: [374, 376, 408]    # NTD表位
+
+  key_mutations:  # 已知关键逃逸突变
+    high_risk: [417, 484, 501, 452, 477]
+    medium_risk: [439, 493, 498, 346]
+    low_risk: [440, 445, 449]
+
+structure_analysis:
+  distance_cutoff: 5.0  # Å，相互作用距离阈值
+  salt_bridge_cutoff: 4.0  # Å，盐桥距离阈值
+  hydrogen_bond_cutoff: 3.5  # Å，氢键距离阈值
+
+risk_assessment:
+  weights:
+    structural_destabilization: 0.3
+    antibody_interface_impact: 0.4
+    ace2_affinity_change: 0.2
+    evolutionary_pressure: 0.1
+
+  thresholds:
+    high_risk: 0.7
+    medium_risk: 0.4
+    low_risk: 0.0

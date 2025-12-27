@@ -1,0 +1,13 @@
+{
+  "total_risk_score": 0.6562953333333333,
+  "risk_level": "\u4e2d\u98ce\u9669",
+  "risk_breakdown": {
+    "structural_destabilization": 0.9019999999999999,
+    "antibody_interface_impact": 0.27,
+    "ace2_affinity_change": 0.8999999999999999,
+    "evolutionary_pressure": 0.9769533333333333
+  },
+  "key_findings": [
+    "\u53d1\u73b09\u4e2a\u5173\u952e\u4f4d\u70b9\u7a81\u53d8"
+  ]
+}

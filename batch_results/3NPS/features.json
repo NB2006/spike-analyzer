@@ -1,0 +1,103 @@
+{
+  "rbd": {
+    "num_residues": 0,
+    "avg_hydrophobicity": 0,
+    "total_charge": 0,
+    "key_sites": {
+      "high_risk": [],
+      "medium_risk": [],
+      "low_risk": []
+    },
+    "residue_list": []
+  },
+  "stability": {
+    "salt_bridges": [
+      {
+        "res1": 81,
+        "res2": 102,
+        "distance": 3.9799238484556585
+      },
+      {
+        "res1": 110,
+        "res2": 111,
+        "distance": 3.697578810283312
+      },
+      {
+        "res1": 113,
+        "res2": 114,
+        "distance": 3.7750490677274735
+      },
+      {
+        "res1": 155,
+        "res2": 156,
+        "distance": 3.5780884653372285
+      }
+    ],
+    "hydrogen_bond_potentials": [
+      {
+        "res1": 185,
+        "res2": 186,
+        "distance": 3.3878558676851007
+      }
+    ],
+    "structural_compactness": 29.43919479285799
+  },
+  "antibody_interface": {
+    "class1": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class2": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class3": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class4": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    }
+  },
+  "ace2_binding": {
+    "binding_sites": [
+      {
+        "site": 24,
+        "aa_code": "G",
+        "binding_affinity": 0.3,
+        "charge": 0,
+        "hydrophobicity": -0.4
+      },
+      {
+        "site": 42,
+        "aa_code": "H",
+        "binding_affinity": 0.7,
+        "charge": 0.5,
+        "hydrophobicity": -3.2
+      },
+      {
+        "site": 82,
+        "aa_code": "R",
+        "binding_affinity": 0.7,
+        "charge": 1,
+        "hydrophobicity": -4.5
+      }
+    ],
+    "total_binding_affinity": 1.7,
+    "critical_sites": [
+      42,
+      82
+    ]
+  },
+  "mutation_impact": {
+    "mutations": [],
+    "total_mutations": 0,
+    "key_mutations": [],
+    "avg_impact": 0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "rbd": {
+    "num_residues": 0,
+    "avg_hydrophobicity": 0,
+    "total_charge": 0,
+    "key_sites": {
+      "high_risk": [],
+      "medium_risk": [],
+      "low_risk": []
+    },
+    "residue_list": []
+  },
+  "stability": {
+    "salt_bridges": [
+      {
+        "res1": 92,
+        "res2": 93,
+        "distance": 3.609427031237393
+      }
+    ],
+    "hydrogen_bond_potentials": [],
+    "structural_compactness": 16.53821801101637
+  },
+  "antibody_interface": {
+    "class1": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class2": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class3": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    },
+    "class4": {
+      "sites": [],
+      "total_sites": 0,
+      "avg_solvent_accessibility": 0
+    }
+  },
+  "ace2_binding": {
+    "binding_sites": [
+      {
+        "site": 24,
+        "aa_code": "L",
+        "binding_affinity": 0.5,
+        "charge": 0,
+        "hydrophobicity": 3.8
+      },
+      {
+        "site": 42,
+        "aa_code": "A",
+        "binding_affinity": 0.3,
+        "charge": 0,
+        "hydrophobicity": 1.8
+      },
+      {
+        "site": 82,
+        "aa_code": "P",
+        "binding_affinity": 0.3,
+        "charge": 0,
+        "hydrophobicity": -1.6
+      }
+    ],
+    "total_binding_affinity": 1.1,
+    "critical_sites": []
+  },
+  "mutation_impact": {
+    "mutations": [],
+    "total_mutations": 0,
+    "key_mutations": [],
+    "avg_impact": 0
+  }
+}
